@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://teofiliuss.github.io/sitemap.xml
