@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://teofiliuss.github.io/sitemap.xml
+Sitemap: https://en.zaperbg.com/sitemap.xml
